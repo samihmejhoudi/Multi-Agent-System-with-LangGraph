@@ -1,4 +1,4 @@
-# 🏠 HDB Property Assistant — Multi-Agent LangGraph with Observability & Evaluation
+# 🏠 Multi-Agent System with LangGraph — HDB Property Assistant
 
 A multi-agent assistant for Singapore HDB property questions. A supervisor routes each
 question to a specialist agent (SQL analytics, neighbourhood amenities, or general web
@@ -94,8 +94,8 @@ scored with **Ragas**.
 
 ### 1. Clone
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/samihmejhoudi/Multi-Agent-System-with-LangGraph.git
+cd Multi-Agent-System-with-LangGraph
 ```
 
 ### 2. Install dependencies
